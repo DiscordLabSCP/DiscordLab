@@ -12,9 +12,13 @@
     </Target>
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp" Publicize="true"/>
+        <Reference Include="Assembly-CSharp"/>
+        <Reference Include="Northwood.SCPSL" Publicize="true"/>
+        <Reference Include="Northwood.Versioning"/>
+        <Reference Include="DigitalDust"/>
         <Reference Include="CommandSystem.Core"/>
         <Reference Include="Mirror" Publicize="true"/>
+        <Reference Include="LiteNetLib4Mirror" Publicize="true"/>
         <Reference Include="UnityEngine"/>
         <Reference Include="UnityEngine.CoreModule"/>
         <Reference Include="UnityEngine.PhysicsModule"/>

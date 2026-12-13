@@ -33,7 +33,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp-firstpass" HintPath="$(SL_REFERENCES)\Assembly-CSharp-firstpass.dll" Private="false"/>
+        <Reference Include="DigitalDust" HintPath="$(SL_REFERENCES)\DigitalDust.dll" Private="false"/>
     </ItemGroup>
 
     <ItemGroup>

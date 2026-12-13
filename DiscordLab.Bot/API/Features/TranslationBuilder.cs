@@ -72,7 +72,7 @@ public class TranslationBuilder
         [CreateRegex("isdecont")] = static () => Decontamination.IsDecontaminating.ToString(),
         [CreateRegex("remainingdeconttime")] = GetRemainingDecontaminationTime,
         [CreateRegex("isdecontenabled")] = static () =>
-            (Decontamination.Status == DecontaminationController.DecontaminationStatus.None).ToString(),
+            (Decontamination.Status == DecontaminationStatus.Countdown).ToString(),
         [CreateRegex("decontstate")] = static () => Decontamination.Status.ToString(),
 
         // Round Replacers
@@ -356,7 +356,7 @@ public class TranslationBuilder
             0,
             (float)(DecontaminationController.Singleton
                 .DecontaminationPhases[DecontaminationController.Singleton.DecontaminationPhases.Length - 1]
-                .TimeTrigger - DecontaminationController.GetServerTime))
+                .TimeTrigger - DecontaminationController.ElapsedTime))
         .ToString(CultureInfo.InvariantCulture);
 #pragma warning restore SA1118
 
