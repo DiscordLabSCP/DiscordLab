@@ -163,7 +163,7 @@ public class Events : CustomEventsHandler
         Translation.RoundEnd.SendToChannel(channel, builder);
     }
 
-    public override void OnServerLczDecontaminationStarted()
+    /*public override void OnServerLczDecontaminationStarted()
     {
         if (Config.DecontaminationChannelId == 0)
             return;
@@ -176,7 +176,7 @@ public class Events : CustomEventsHandler
         }
 
         Translation.Decontamination.SendToChannel(channel, new());
-    }
+    }*/
 
     public override void OnPlayerEscaped(PlayerEscapedEventArgs ev)
     {

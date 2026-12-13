@@ -12,7 +12,6 @@
     </Target>
 
     <ItemGroup>
-        <Reference Include="Assembly-CSharp"/>
         <Reference Include="Northwood.SCPSL" Publicize="true"/>
         <Reference Include="Northwood.Versioning"/>
         <Reference Include="DigitalDust"/>
